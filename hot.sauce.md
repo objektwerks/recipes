@@ -12,8 +12,8 @@ Preparation
 -----------
 1. Remove pepper stems.
 
-Cook
-----
+Roast
+-----
 1. Roast peppers in oven @475 for 15+ minutes.
 
 Blend
