@@ -28,15 +28,13 @@ Fermentation
 
 Oven
 ----
-1. Place skillet in oven.
-2. Pre-heat oven @ 500 degrees.
+1. Pre-heat oven @ 500 degrees.
 
 Shape
 -----
-1. Remove skillet from oven.
-2. Spread olive oil in skillet.
-3. Place dough in skillet.
-4. Stretch dough evenly thoughout skillet.
+1. Spread olive oil in skillet.
+2. Place dough in skillet.
+3. Stretch dough evenly thoughout skillet.
 
 Toppings
 --------
